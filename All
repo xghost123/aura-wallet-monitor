@@ -1,0 +1,36 @@
+crypto-wallet-dashboard/
+├── backend/
+│   ├── package.json
+│   ├── server.js
+│   ├── .env.example
+│   ├── config/
+│   │   └── chains.js
+│   ├── models/
+│   │   └── Wallet.js
+│   ├── services/
+│   │   ├── walletService.js
+│   │   ├── monitorService.js
+│   │   └── withdrawService.js
+│   ├── utils/
+│   │   ├── ethereum.js
+│   │   ├── solana.js
+│   │   └── tron.js
+│   └── routes/
+│       └── walletRoutes.js
+└── frontend/
+    ├── package.json
+    ├── public/
+    │   └── index.html
+    └── src/
+        ├── index.js
+        ├── App.js
+        ├── App.css
+        ├── components/
+        │   ├── Dashboard.js
+        │   ├── Dashboard.css
+        │   ├── AddWallet.js
+        │   ├── AddWallet.css
+        │   ├── WalletCard.js
+        │   └── WalletCard.css
+        └── services/
+            └── api.js

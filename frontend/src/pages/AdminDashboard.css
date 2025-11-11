@@ -1,0 +1,134 @@
+.admin-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.admin-header {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(243, 247, 255, 0.95) 100%);
+  padding: 3rem;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(59, 110, 220, 0.15);
+  border: 1px solid rgba(59, 110, 220, 0.1);
+}
+
+.admin-header h1 {
+  font-size: 2.8rem;
+  color: #1a2935;
+  margin: 0 0 0.5rem 0;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.admin-header p {
+  font-size: 1.05rem;
+  color: #7a9bc4;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Original Dashboard Stats */
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(76, 110, 219, 0.12);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(59, 110, 220, 0.1);
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(76, 110, 219, 0.2);
+}
+
+.stat-card h3 {
+  font-size: 0.95rem;
+  color: #7c8ba6;
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #76b0f1 0%, #4c6edb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #a0aec0;
+  display: block;
+  margin-top: 0.8rem;
+  font-weight: 500;
+}
+
+/* New Section */
+.admin-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.admin-section h2 {
+  font-size: 1.8rem;
+  color: #1a2935;
+  margin: 0;
+  font-weight: 700;
+}
+
+/* Admin Actions */
+.admin-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.admin-actions .btn-primary {
+  min-width: 180px;
+}
+
+@media (max-width: 768px) {
+  .admin-main {
+    gap: 1.5rem;
+  }
+
+  .admin-header {
+    padding: 1.5rem;
+  }
+
+  .admin-header h1 {
+    font-size: 2rem;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-value {
+    font-size: 2.5rem;
+  }
+
+  .admin-actions {
+    flex-direction: column;
+  }
+
+  .admin-actions .btn-primary {
+    width: 100%;
+  }
+}

@@ -1,0 +1,74 @@
+.all-wallets-container {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(243, 247, 255, 0.95) 100%);
+  border-radius: 25px;
+  padding: 2rem;
+  box-shadow: 0 15px 40px rgba(59, 110, 220, 0.15);
+  border: 1px solid rgba(59, 110, 220, 0.1);
+}
+
+.all-wallets-container h2 {
+  font-size: 2rem;
+  color: #1a2935;
+  margin: 0 0 2rem 0;
+  font-weight: 700;
+}
+
+.wallets-table {
+  overflow-x: auto;
+}
+
+.wallets-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.wallets-table thead {
+  background: linear-gradient(135deg, #e8f0ff 0%, #f0f4ff 100%);
+  border-bottom: 2px solid #3b6edc;
+}
+
+.wallets-table th {
+  padding: 1.2rem;
+  text-align: left;
+  font-weight: 700;
+  color: #1a2935;
+  letter-spacing: 0.3px;
+  font-size: 0.9rem;
+}
+
+.wallets-table td {
+  padding: 1.2rem;
+  border-bottom: 1px solid #e8f0ff;
+  color: #5a7b99;
+  font-size: 0.9rem;
+}
+
+.wallets-table tbody tr {
+  transition: all 0.3s ease;
+}
+
+.wallets-table tbody tr:hover {
+  background: #f8fafc;
+  box-shadow: inset 0 0 10px rgba(59, 110, 220, 0.05);
+}
+
+.total-balance {
+  font-weight: 700;
+  color: #4caf50;
+  background: rgba(76, 175, 80, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .wallets-table {
+    overflow-x: scroll;
+  }
+
+  .wallets-table th,
+  .wallets-table td {
+    padding: 0.8rem;
+    font-size: 0.85rem;
+  }
+}
+
